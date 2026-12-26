@@ -7,7 +7,7 @@ A logic circuit simulator that runs in your browser.
 ![image](screenshot.png)
 
 The latest version is available at:  
-https://marihachi.logical-flower.net/sazanka/
+https://sazanka.logical-flower.net/
 
 See the [user manual](docs/manual/README.md) (Japanese only) for how to use it.
 

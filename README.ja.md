@@ -7,7 +7,7 @@
 ![image](screenshot.png)
 
 以下のページで最新版を公開しています:  
-https://marihachi.logical-flower.net/sazanka/
+https://sazanka.logical-flower.net/
 
 使い方は[操作マニュアル](docs/manual/README.md)を参照してください。
 

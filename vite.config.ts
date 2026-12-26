@@ -47,8 +47,8 @@ export default defineConfig({
       },
     },
   },
-  // GitHub Pages では https://<ユーザー名>.github.io/sazanka/ に置かれるので、その位置から読めるようにする
-  base: '/sazanka/',
+  // 公開先 (https://sazanka.logical-flower.net/) ではドメインの直下に置かれる
+  base: '/',
   plugins: [
     react(),
     license({
